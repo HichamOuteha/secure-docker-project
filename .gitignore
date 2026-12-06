@@ -1,0 +1,33 @@
+# Secrets et configuration locale
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+build/
+dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (peut être versionné si nécessaire)
+reports/
+
+# Backups
+configs/backup/
+*.backup
